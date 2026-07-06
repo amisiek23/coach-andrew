@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const LINKS = [
   { label: "Home",            href: "/" },
-  { label: "About Me",        href: "/about" },
+  { label: "About Us",        href: "/about" },
   { label: "Shop",            href: "/shop" },
   { label: "Thinking Corner", href: "/blog" },
   { label: "Contact",         href: "/contact" },

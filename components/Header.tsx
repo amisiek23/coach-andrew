@@ -8,7 +8,7 @@ const STATIC_NAV = [
   { label: "Home",            href: "/" },
   { label: "Shop",             href: "/shop" },
   { label: "Thinking Corner", href: "/blog" },
-  { label: "About Me",        href: "/about" },
+  { label: "About Us",        href: "/about" },
   { label: "Contact",         href: "/contact" },
 ];
 
