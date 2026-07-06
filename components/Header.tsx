@@ -39,7 +39,7 @@ export default function Header() {
             fontFamily: "var(--font-heading), 'Libre Baskerville', Georgia, serif",
             fontSize: "1.45rem", fontWeight: 700, color: "#151716", letterSpacing: "-0.01em",
           }}>
-            CoachAndrew
+            NewCoachEra
           </span>
         </Link>
 

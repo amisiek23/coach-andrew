@@ -21,7 +21,7 @@ export default function Footer() {
               fontFamily: "var(--font-heading), 'Libre Baskerville', Georgia, serif",
               fontSize: "1.35rem", fontWeight: 700, color: "#fff", marginBottom: ".4rem",
             }}>
-              CoachAndrew
+              NewCoachEra
             </p>
             <p style={{ fontSize: ".8125rem", color: "#a8d878", letterSpacing: ".18em", textTransform: "uppercase", marginBottom: "1rem" }}>
               Breath. Act. Grow.
@@ -51,7 +51,7 @@ export default function Footer() {
 
         <div style={{ marginTop: "3rem", paddingTop: "1.5rem", borderTop: "1px solid #222", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "1rem" }}>
           <p style={{ fontSize: ".8125rem", color: "#555" }}>
-            &copy; {year} CoachAndrew. All rights reserved.
+            &copy; {year} NewCoachEra. All rights reserved.
           </p>
           <p style={{ fontSize: ".8125rem", color: "#555" }}>
             Built with Next.js
