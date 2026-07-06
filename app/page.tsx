@@ -59,12 +59,12 @@ export default function HomePage() {
               fontSize: "1.125rem", color: "rgba(255,255,255,.82)",
               lineHeight: 1.65, marginBottom: "2.25rem", maxWidth: "480px",
             }}>
-              Breath. Act. Grow. An unorthodox approach to tennis.
+              Breath. Move. Grow. An unorthodox approach to tennis.
             </p>
 
             <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
               <Link href="/blog" className="btn btn-outline-white">Thinking Corner</Link>
-              <Link href="/about" className="btn btn-green">About Me</Link>
+              <Link href="/about" className="btn btn-green">About Us</Link>
             </div>
           </div>
         </div>

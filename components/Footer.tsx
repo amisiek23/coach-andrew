@@ -24,7 +24,7 @@ export default function Footer() {
               NewCoachEra
             </p>
             <p style={{ fontSize: ".8125rem", color: "#a8d878", letterSpacing: ".18em", textTransform: "uppercase", marginBottom: "1rem" }}>
-              Breath. Act. Grow.
+              Breath. Move. Grow.
             </p>
             <p style={{ fontSize: ".875rem", color: "#888", lineHeight: 1.65 }}>
               First Principles Coaching for meaning, performance and lasting personal growth.

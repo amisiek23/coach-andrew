@@ -35,7 +35,7 @@ export default function BlogPage() {
         <div className="container" style={{ maxWidth: "760px" }}>
 
           <p style={{ fontFamily: "var(--font-heading), serif", fontSize: "1.375rem", fontWeight: 700, color: "var(--green)", marginBottom: ".75rem", letterSpacing: ".03em" }}>
-            Breath. Act. Grow.
+            Breath. Move. Grow.
           </p>
 
           <p style={{ fontSize: "1.0625rem", color: "var(--text)", lineHeight: 1.75, marginBottom: ".75rem" }}>

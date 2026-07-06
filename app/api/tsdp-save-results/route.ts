@@ -134,7 +134,7 @@ export async function POST(req: Request) {
 
         <!-- Footer -->
         <div style="background:#EAF7EB;padding:20px 32px;text-align:center;border-top:1px solid #c8e0c4;">
-          <p style="font-size:13px;color:#377A00;font-weight:600;margin:0;font-style:italic;">CoachAndrew · Breath. Act. Grow.</p>
+          <p style="font-size:13px;color:#377A00;font-weight:600;margin:0;font-style:italic;">CoachAndrew · Breath. Move. Grow.</p>
         </div>
 
       </div>
