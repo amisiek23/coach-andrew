@@ -232,6 +232,12 @@ X is potential,  something real, but often untrained or simply missed and unreco
                 role: "Lecturer, University School of Physical Education · Coach & Speaker, International Tennis Federation",
                 region: "🇵🇱 Poland",
               },
+              {
+                quote: "That moment of silence you led us into has stayed with me. It was so powerful. You made stillness feel safe and meaningful, and I think everyone felt the calm you brought into the room. The way you broke down complex ideas like the id, ego, and superego into simpler, relatable language made it so much easier for everyone to connect. The questionnaire was brilliant too — people who are usually hesitant or disconnected were reflecting, sharing, and really thinking about themselves in a new way. That was amazing to witness.",
+                name: "Surbhi Tyagi",
+                role: "Wellbeing Officer · William College",
+                region: "🇬🇧 UK",
+              },
             ].map(({ quote, name, role, region }) => (
               <ReviewCard key={name} quote={quote} name={name} role={role} region={region} />
             ))}
