@@ -42,11 +42,10 @@ body {
 @media (max-width: 900px)  { .hero-section { min-height: 480px; } }
 @media (max-width: 600px)  { .hero-section { min-height: 400px; } }
 
-/* Stats strip: wrap + shrink at tablet and below */
-@media (max-width: 960px) {
-  .stats-strip { flex-wrap: wrap !important; gap: 1.25rem 2rem !important; }
-  .stats-strip > div { flex-shrink: 1 !important; }
-}
+/* Stats strip: wrap so longer ATP/WTA labels stay readable */
+.stats-strip { flex-wrap: wrap; }
+.stats-strip-item { flex: 1 1 8.5rem; max-width: 12.5rem; }
+.stats-strip-item:nth-child(3) { flex-basis: 13.5rem; max-width: 15.5rem; }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading), "Libre Baskerville", Georgia, serif;
@@ -206,7 +205,8 @@ img { display: block; max-width: 100%; }
 
   /* Stats strip — wrap into 2 columns */
   .stats-strip     { flex-wrap: wrap !important; gap: 1.25rem 2rem !important; justify-content: center !important; }
-  .stats-strip > div { min-width: calc(50% - 2rem); }
+  .stats-strip > div,
+  .stats-strip-item { min-width: calc(50% - 2rem); max-width: calc(50% - 1rem); flex-basis: calc(50% - 2rem); }
   .stats-strip > div > div:first-child { white-space: nowrap; font-size: 1.1rem !important; }
 
   /* Reduce heavy section vertical padding site-wide */
@@ -229,7 +229,12 @@ img { display: block; max-width: 100%; }
 }
 
 @media (max-width: 400px) {
-  .stats-strip > div { min-width: 100%; }
+  .stats-strip > div,
+  .stats-strip-item { min-width: 100%; max-width: 100%; flex-basis: 100%; }
+}
+
+@media (max-width: 420px) {
+  .shop-card-footer { flex-wrap: wrap; }
 }
 
 /* Spectra / UAGB blocks */

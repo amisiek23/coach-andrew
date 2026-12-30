@@ -72,17 +72,18 @@ export default function HomePage() {
 
       {/* ── STATS STRIP ──────────────────────────────────────────────────── */}
       <section style={{ background: "#377A00", color: "#fff", padding: "2rem 0" }}>
-        <div className="container stats-strip" style={{ display: "flex", justifyContent: "center", gap: "clamp(1rem, 2.5vw, 3rem)", flexWrap: "nowrap" }}>
+        <div className="container stats-strip" style={{ display: "flex", justifyContent: "center", alignItems: "flex-start", gap: "clamp(1rem, 2.5vw, 2.25rem)", flexWrap: "wrap" }}>
           {[
             { number: "25+",           label: "Years coaching" },
             { number: "5🥇 3🥈 5🥉",   label: "National medals" },
-            { number: "10+ ATP · 3 WTA", label: "Professional career players" },
+            { number: "10+ ATP",       label: "Worked with as coach, supervisor or team captain" },
+            { number: "3 WTA",         label: "Personally coached" },
             { number: "4",             label: "Generations of players coached" },
-             { number: "3",         label: " years academic teaching " }
+            { number: "3",             label: "years academic teaching" },
           ].map(stat => (
-            <div key={stat.label} style={{ textAlign: "center" }}>
+            <div key={stat.label} className="stats-strip-item" style={{ textAlign: "center" }}>
               <div style={{ fontFamily: "var(--font-heading), serif", fontSize: "clamp(1rem, 2vw, 1.75rem)", fontWeight: 700, whiteSpace: "nowrap" }}>{stat.number}</div>
-              <div style={{ fontFamily: "var(--font-body), system-ui", fontSize: ".8125rem", opacity: .85, letterSpacing: ".06em", textTransform: "uppercase" }}>{stat.label}</div>
+              <div style={{ fontFamily: "var(--font-body), system-ui", fontSize: ".8125rem", opacity: .85, letterSpacing: ".06em", textTransform: "uppercase", lineHeight: 1.35 }}>{stat.label}</div>
             </div>
           ))}
         </div>

@@ -68,7 +68,7 @@ export default function BlogPage() {
             A note from me
           </h2>
           <p style={{ fontSize: "1.0625rem", color: "var(--text)", lineHeight: 1.75, marginBottom: ".75rem" }}>
-            I&apos;ve spent over a decade working with individuals who are committed to showing up better — not just on the court or in the boardroom, but in life. What I&apos;ve found, again and again, is that the real breakthroughs happen in the quiet moments between the big ones.
+            I&apos;ve spent more than 25 years working with individuals who are committed to showing up better — not just on the court or in the boardroom, but in life. What I&apos;ve found, again and again, is that the real breakthroughs happen in the quiet moments between the big ones.
           </p>
           <p style={{ fontSize: "1.0625rem", color: "var(--text)", lineHeight: 1.75, fontStyle: "italic" }}>
             This blog is where I share those insights. Pull up a chair.
