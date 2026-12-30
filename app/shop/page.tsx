@@ -18,7 +18,8 @@ const products = [
     href: "/true-self-discovery-profile",
     accent: "#377A00",
     accentBg: "#EAF7EB",
-    price: "from £10",
+    price: "£10",
+    priceNote: "or £85 with a consultation",
   },
   {
     emoji: "🌿",
@@ -30,7 +31,8 @@ const products = [
     href: "/self-mastery-profile",
     accent: "#2D5A8E",
     accentBg: "#EEF4FF",
-    price: "from £25",
+    price: "£25",
+    priceNote: "or £100 with a consultation",
   },
   {
     emoji: "🎾",
@@ -131,8 +133,13 @@ export default function ShopPage() {
                     ))}
                   </ul>
 
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: "auto" }}>
-                    <span style={{ fontSize: 18, fontWeight: 800, color: p.accent }}>{p.price}</span>
+                  <div className="shop-card-footer" style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", gap: 12, marginTop: "auto" }}>
+                    <div style={{ minWidth: 0 }}>
+                      <div style={{ fontSize: 18, fontWeight: 800, color: p.accent, lineHeight: 1.2 }}>{p.price}</div>
+                      {"priceNote" in p && p.priceNote && (
+                        <div style={{ fontSize: 13, fontWeight: 600, color: p.accent, marginTop: 4, lineHeight: 1.35 }}>{p.priceNote}</div>
+                      )}
+                    </div>
                     <Link
                       href={p.href}
                       style={{
@@ -140,6 +147,7 @@ export default function ShopPage() {
                         color: "#fff", background: p.accent,
                         borderRadius: 50, textDecoration: "none",
                         boxShadow: `0 4px 12px ${p.accent}44`,
+                        flexShrink: 0,
                       }}
                     >
                       Learn More →

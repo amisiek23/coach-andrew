@@ -20,7 +20,7 @@ const MEDALS = [
 const MILESTONES = [
   {
     title: "High-Performance Coaching",
-    body:  "Developed national-level players, including guiding Karolina Filipiak from U16 #20 to Junior National Champion — with a win over future world No. 2 Agnieszka Radwańska. Led 5 players to ATP and 3 to WTA professional careers.",
+    body:  "Developed national-level players, including guiding Karolina Filipiak from U16 #20 to Junior National Champion — with a win over future world No. 2 Agnieszka Radwańska. Personally coached 5 players to ATP and 3 to WTA professional careers.",
   },
   {
     title: "Leadership in Action",
@@ -102,7 +102,7 @@ export default function AboutPage() {
               <div style={{ width: "36px", height: "2px", background: "var(--green)", borderRadius: "2px", marginBottom: "1rem" }} />
 
               <p style={{ fontSize: ".9375rem", color: "#444", lineHeight: 1.75, marginBottom: "1rem" }}>
-                Andrzej Misiek is a lifelong student of human potential. A former Top-10 junior and national coach in Poland. He spent the past 20 years developing players across Europe, United States and Australia.
+                Andrzej Misiek is a lifelong student of human potential. A former Top-10 junior and national coach in Poland. He has spent more than 25 years developing players across Europe, United States and Australia.
               </p>
               <p style={{ fontSize: ".9375rem", color: "#444", lineHeight: 1.75, marginBottom: "1rem" }}>
                 His approach blends high-performance practices with psychology, mindfulness, and authentic leadership, helping athletes unlock the deeper potential.
